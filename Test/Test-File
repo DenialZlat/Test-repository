@@ -1,5 +1,5 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Прийом, прийом... Перевірка коду... Здається працює");
+        System.out.println("Перевірка комміту");
     }
 }
